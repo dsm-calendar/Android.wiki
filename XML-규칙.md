@@ -14,5 +14,5 @@ id는 snake case를 따르며, **뷰 이름_부모 이름_자신 이름**으로 
 어떤 종류이건 버튼일 경우에는 뷰 이름을 **button**으로 통일합니다.  
 예시) 뷰 이름이 Button이든, ImageButton이든, RadioButton이든 **button_...**  
 
-외부는 최대한 고려하지 않고 내부만 고려합니다. 즉, 일반적인 id라도 파일 이름이 id에 들어가지 않게 짓습니다.  
-예시) time_table.xml 내부의 뷰이고, 뷰 이름이 TextView이고 자신의 이름이 title이면 tv_timeTable_title이라 짓지 말고 **tv_tile**이라고 짓습니다.  
+id가 다른 곳에서도 쓰일만한 이름이라면 파일의 이름을 자신의 이름 앞에 붙입니다.    
+예시) time_table.xml 내부의 뷰이고, 뷰 이름이 TextView이고 자신의 이름이 title이면 **tv_timeTableTitle**이라 짓습니다.
