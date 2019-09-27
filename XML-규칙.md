@@ -1,6 +1,9 @@
 # 파일 규칙
 xml 파일의 이름은 **집합 이름_파일 고유 이름** 으로 명명합니다.
-예시) 집합이 activity고 파일 고유 이름이 login이면 activity_login.xml
+예시) 집합이 activity고 파일 고유 이름이 login이면 **activity_login.xml**
+
+xml 파일은 대문자를 허용하지 않기에 여러 단어더라도 전부 소문자로 붙여서 명명합니다.
+예시) 집합이 menu고 파일 고유 이름이 toolbar이면 menu_toolBar.xml이나 menu_tool_bar.xml이 아닌 **menu_toolbar.xml**
 
 # id 규칙
 id는 snake case를 따르며, **뷰 이름_파일 고유 이름_부모 이름_자신 이름**으로 명명합니다.  
