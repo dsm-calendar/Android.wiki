@@ -1,9 +1,9 @@
 # id 규칙
-id는 snake case를 따르며, **뷰 이름_부모 이름_자신 이름**으로 명명합니다.  
-예시) 뷰 이름이 view고, 부모의 이름이 parent고, 자신의 이름이 child면 **view_parent_child**  
+id는 snake case를 따르며, **뷰 이름_파일 고유 이름_부모 이름_자신 이름**으로 명명합니다.  
+예시) 뷰 이름이 view고, 파일 이름이 activity_login.xml이고, 부모의 이름이 parent고, 자신의 이름이 child면 **view_login_parent_child**  
 
 만약 부모가 루트일 경우에는 부모의 이름을 쓰지 않습니다.  
-예시) 뷰 이름이 view고, 자신의 이름이 my고, 부모가 루트면 **view_my**  
+예시) 뷰 이름이 view고, 파일 이름이 activity_login.xml이고, 자신의 이름이 my고, 부모가 루트면 **view_login_my**  
 
 뷰 이름이 한 단어이면 그대로 쓰고, 두 단어 이상이면 첫 글자만 씁니다.  
 예시) 뷰 이름이 **view면 view_...**, 뷰 이름이 TextView이면 **tv_...**  
@@ -13,6 +13,3 @@ id는 snake case를 따르며, **뷰 이름_부모 이름_자신 이름**으로 
 
 어떤 종류이건 버튼일 경우에는 뷰 이름을 **button**으로 통일합니다.  
 예시) 뷰 이름이 Button이든, ImageButton이든, RadioButton이든 **button_...**  
-
-id가 다른 곳에서도 쓰일만한 이름이라면 파일의 이름을 자신의 이름 앞에 붙입니다.    
-예시) time_table.xml 내부의 뷰이고, 뷰 이름이 TextView이고 자신의 이름이 title이면 **tv_timeTableTitle**이라 짓습니다.
